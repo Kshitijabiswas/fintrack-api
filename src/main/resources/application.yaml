@@ -1,6 +1,9 @@
 spring:
   application:
     name: fintrack
+    main:
+      web-application-type: servlet
+
   datasource:
     url: jdbc:postgresql://postgres:5432/fintrackdb
     username: postgres
