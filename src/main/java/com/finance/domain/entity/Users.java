@@ -1,4 +1,4 @@
-package com.finance.entity;
+package com.finance.domain.entity;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.EnumType;
